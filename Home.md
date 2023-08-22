@@ -40,7 +40,7 @@ The LinkedIn Job Scraper Flask App offers the following features:
 ## **Usage**
 Currently, visiting the main page (http://127.0.0.1:5000/) triggers the scraping process, and you can monitor the progress in the terminal.
 
-### **Configuration**
+## **Configuration**
 You can customize the job search URLs by modifying the 'links' dictionary in 'app.py'. This allows you to target specific countries, work types, and search preferences.
 
 ## **Contributing**
